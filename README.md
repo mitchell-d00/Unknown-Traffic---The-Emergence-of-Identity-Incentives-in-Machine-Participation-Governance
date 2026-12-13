@@ -496,3 +496,7 @@ The question becomes:
 Under what conditions should unknown machine consumers be permitted to participate?
 
 That question remains stable regardless of how intelligent future machine systems become.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
